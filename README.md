@@ -1,60 +1,112 @@
-# varshitha
-👋 Hi, I’m Kampamalla Varshitha!
+# 👋 Hi, I'm Kampamalla Varshitha!
 
-🚀 Aspiring Data Analyst | Data Science Enthusiast | Machine Learning Practitioner
-Passionate about transforming data into insights, building analytical solutions, and solving real-world data-driven problems.
+## 🚀 Android & Flutter Developer | Mobile App Developer | UI/UX Enthusiast
 
-🧠 About Me
+I'm a passionate Mobile Application Developer specializing in building modern, responsive, and user-friendly Android and Flutter applications. I enjoy transforming ideas into real-world mobile experiences with clean architecture and beautiful UI.
 
-📊 Data Analyst Enthusiast – Data Cleaning, EDA, Visualization, Predictive Analysis
-🤖 Machine Learning Learner – Model Building, Evaluation, Applied ML
-💻 Python Developer – Data pipelines, analysis scripts, automation
-📈 Analytics Mindset – Business insights, reporting, decision support
-🎓 Education – B.Tech in Computer Science & Business Systems
+---
 
-🔧 Skills & Tools
-💬 Languages
-    Python,SQL
+## 💡 About Me
 
-🤖 Machine Learning & AI
+📱 Android Application Developer
 
-Scikit-learn NumPy Pandas
-Large Language Models (LLMs)
+💙 Flutter Developer
 
-📈 Data Science & Analytics
+🎨 UI/UX Enthusiast
 
-Pandas,NumPy, Matplotlib, Seaborn
-Exploratory Data Analysis (EDA)
-Feature Engineering
+🔥 Firebase Integration
 
-📊 Data Visualization
+🌐 REST API Integration
 
-Power BI ,Excel (Pivot Tables, VLOOKUP)
+🛒 E-Commerce & Food Delivery App Development
 
-🧰 Tools & Platforms
+📦 Clean Architecture & Material Design
 
-Git ,GitHub ,Jupyter Notebook
-Google Colab
+🎓 B.Tech in Computer Science & Business Systems
+
+---
+
+## 🛠 Tech Stack
+
+### 📱 Mobile Development
+
+- Java
+- Kotlin (Learning)
+- Flutter
+- Dart
+- XML
+
+### 🔥 Backend & Database
+
+- Firebase Authentication
+- Firebase Firestore
+- Firebase Storage
+- MySQL
+- REST APIs
+- Retrofit
+
+### 🎨 UI / UX
+
+- Material Design 3
+- ConstraintLayout
+- RecyclerView
+- ViewPager2
+- Lottie Animation
+- Motion Layout
+
+### 🧰 Tools
+
+- Android Studio
+- VS Code
+- Git
+- GitHub
+- Postman
+- Figma
+
+---
+
+# 🌟 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| 🍔 **CraveNow** | Modern Food Delivery Application with OTP Authentication, Cart, Orders & Beautiful UI | Java, Firebase, REST API |
+| 💬 **Vilva Chat** | Real-time Chat & E-commerce Android Application | Java, Firebase |
+| 🛍️ **Business App** | Business Management & Product Ordering Application | Java, MySQL |
+| ✈️ **Pocket Trip** | Travel Planning Android Application | Java, MongoDB |
+| 🛒 **E-Commerce App** | Shopping Application with Payment Integration | Java, Retrofit |
+
+---
+
+# 🚀 Currently Learning
+
+✅ Flutter
+
+✅ Dart
+
+✅ Clean Architecture
+
+✅ MVVM
+
+✅ Jetpack Compose
+
+✅ State Management
 
 
-🌟 Featured Projects
-| Project                                      | Description                                                    | Tech                    |
-| -------------------------------------------- | -------------------------------------------------------------- | ----------------------- |
-| 💳 **Credit Card Fraud Detection**           | ML-based system to detect fraudulent transactions              | Python, Scikit-learn    |
-| 🤖 **Multimodal RAG-Based AI System**        | Retrieval-Augmented Generation system for intelligent querying | Python, LLMs, LangChain |
-| 🧬 **Probiotics Data Analysis & Prediction** | Data analysis and prediction on probiotics datasets            | Pandas, NumPy, ML       |
-| 💄 **Facial Products Price Estimation**      | Price prediction with Power BI dashboards                      | Python, Power BI        |
+# 🌍 Connect With Me
 
-🌅 Commit Time Analysis
+💼 LinkedIn
+https://linkedin.com/in/varshitha32
 
-🌞 Morning 🌇 Daytime 🌆 Evening 🌙 Night
-░░░░░░░░░░ ██████░░░░░ ████████░░░ ███████░░░
-15%   30%   35%   20%
+📧 Email
+kampallavarshitha@gmail.com
 
+💻 GitHub
+https://github.com/YOUR_GITHUB_USERNAME
 
-🌐 Connect With Me
-🔗 LinkedIn: linkedin.com/in/varshitha32
-📧 Email: kampallavarshitha@gmail.com
+---
 
-🧩 “Data tells stories — I turn them into insights.”
-Most of my commits happen during evening & night learning sessions 🚀
+## 💬 Quote
+
+> "Building mobile experiences that users love, one screen at a time."
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
